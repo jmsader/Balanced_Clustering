@@ -1,0 +1,5 @@
+#!/bin/bash
+
+python -m venv clustenv || python3 -m venv clustenv
+source clustenv/bin/activate
+pip install -r requirements.txt || pip3 install -r requirements.txt
