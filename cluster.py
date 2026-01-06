@@ -7,7 +7,6 @@ import matplotlib.pyplot as plt
 from sklearn.preprocessing import MinMaxScaler
 from scipy.spatial.distance import cdist
 from scipy.optimize import linear_sum_assignment
-from mpl_toolkits.mplot3d import Axes3D
 
 
 def get_data(path, plot_dim):
