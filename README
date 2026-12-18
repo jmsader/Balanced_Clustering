@@ -1,25 +1,25 @@
 This is a balanced clustering tool.
 
 OPTIONS 
--i [input file path (default inputs.csv)]
+-i [input file path (default input.csv)]
 -c [max number of clusters (default 5)]
--d [plot first d csv columns (defualt 3)]
+-d [plot first d csv columns (default 3)]
 -t [title for plot (default none)]
 -s [True (t) or False (f) to save plot to outputs folder (default f)] 
 
 INPUTS
-Place inputs to be clustered, 1 per row, in inputs.csv
+Place inputs to be clustered, 1 per row, in input.csv
 the name goes in the first column, the rest are numeric features to cluster on
 the first -d numeric features will be plotted
 
 TO RUN
 be in the project root directory
-if the "clustenv" virutal environemnt is not active, run: ./setup
+if the "clustenv" virtual environment is not active, run: ./setup
 run: python cluster.py [options] 
 ex: python cluster.py -i presets/FBS.csv -c 8 -d 3 -t FBS teams clustered by location -s t
 
 PITFALLS
-make sure inputs are in inputs.txt or use a "Preset" file
+make sure inputs are in input.csv or use a "Preset" file
 you must have pip/pip3 and python/python3
 if the terminal commands don't work, try using python3 and/or pip3
 you may need to run chmod +x setup to gain permissions for the script
